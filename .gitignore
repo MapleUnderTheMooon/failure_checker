@@ -1,0 +1,94 @@
+# Miscellaneous
+*.class
+*.log
+*.log.*
+*.pyc
+*.swp
+*.swo
+*~$*.*
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.cache/
+.hyphenv/
+.history
+.parcel-cache/
+.svn/
+.swiftpm/
+.temp/
+.tmp/
+.trae/
+.vagrant/
+.cache/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+.vscode/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# JetBrains IDEs
+*.iml
+*.ipr
+*.iws
+.idea/
+.idea_modules/
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/CHANGELOG.md
+!.vscode/README.md
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Environment and configuration files
+.env
+.env.*
+!.env.example
+.config/
+local.properties
+
+# Testing and coverage related
+/test-results/
+/coverage/
+*.lcov
+.coverage
+.coverage.*
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Web platform
+/web/build/
+/web/dist/
+/web/.cache/
+/web/coverage/
